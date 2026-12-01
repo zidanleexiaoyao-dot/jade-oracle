@@ -1,0 +1,11 @@
+{
+  "scheme_id": "user-companion-tiaohou-v1",
+  "source_status": "user_supplied_secondary_notes; textbook table attribution not independently verified",
+  "source_documents": ["chatgpt_skill_bazi_system.md", "lu_zhiji_bazi_knowledge_system.md"],
+  "stem_scores": {"甲": 3, "乙": 1, "丙": 6, "丁": 4, "戊": 5, "己": -4, "庚": -1, "辛": -3, "壬": -5, "癸": -6},
+  "branch_scores": {"寅": 3, "卯": 1, "辰": -4, "巳": 5, "午": 6, "未": 3, "申": -2, "酉": -3, "戌": 4, "亥": -5, "子": -6, "丑": -4},
+  "month_bonus": {"寅": 0, "卯": 1, "辰": 2, "巳": 3, "午": 4, "未": 3, "申": 0, "酉": -1, "戌": -2, "亥": -3, "子": -4, "丑": -4},
+  "neutral_min": -6,
+  "neutral_max": 6,
+  "meaning": "A symbolic score in the supplied companion scheme; not a physical measurement, probability, medical finding, or automatic yongshen selection."
+}

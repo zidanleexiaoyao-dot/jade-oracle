@@ -1,0 +1,25 @@
+{
+  "source_role": "user-provided secondary companion documents",
+  "documents": [
+    {
+      "filename": "chatgpt_skill_bazi_system.md",
+      "size_bytes": 23103,
+      "sha256": "2a00ef31a84f92d38fe61f34904cee37106131008e3cd5d205bff378bc6ab42d"
+    },
+    {
+      "filename": "lu_zhiji_bazi_knowledge_system.md",
+      "size_bytes": 25216,
+      "sha256": "7b64e14971af15213def1d86ce3c8ce83b579134fe38496fba70e25c39ece2ea"
+    }
+  ],
+  "integration": "Deduplicated into integrated guidance, scoring reference, report template and a local helper; original deployment examples are not a live connection.",
+  "textbook_score_table_status": "Attribution to textbook tables 5.4-5.6 is not independently verified against original table pages.",
+  "corrections": [
+    "Sample nine-grade strength branch logic not used as a classifier",
+    "Repeated stems and branches kept as separate positions",
+    "-6 is inside the inclusive neutral score interval",
+    "Chen branch contains Wu, Yi and Gui; not Jia",
+    "15-year book illustration distinguished from companion 16-year intervals",
+    "Si hidden-stem qi order follows the existing chart calculator"
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "files": [
+    {
+      "name": "陆致极《命运的求索》：学习索引",
+      "path": "../bazi/references/lu-zhiji-reading-guide.md"
+    },
+    {
+      "name": "陆致极《命运的求索》：历史与概念",
+      "path": "../bazi/references/lu-zhiji-history.md"
+    },
+    {
+      "name": "陆致极《命运的求索》：方法辨析",
+      "path": "../bazi/references/lu-zhiji-methods.md"
+    },
+    {
+      "name": "陆致极《命运的求索》：多视角分析",
+      "path": "../bazi/references/lu-zhiji-multiview.md"
+    },
+    {
+      "name": "陆致极《命运的求索》：局限与证据边界",
+      "path": "../bazi/references/lu-zhiji-limits.md"
+    },
+    {
+      "name": "两份陆氏补充材料合并：四视角整合",
+      "path": "../bazi/references/lu-zhiji-integrated-system.md"
+    },
+    {
+      "name": "两份陆氏补充材料合并：补充计分",
+      "path": "../bazi/references/lu-zhiji-companion-scoring.md"
+    },
+    {
+      "name": "两份陆氏补充材料合并：报告模板",
+      "path": "../bazi/references/lu-zhiji-report-template.md"
+    },
+    {
+      "name": "陆致极《八字命理学进阶教程》：章节索引",
+      "path": "../bazi/references/lu-zhiji-advanced-index.md"
+    },
+    {
+      "name": "陆致极《八字命理学进阶教程》：四视角与调候",
+      "path": "../bazi/references/lu-zhiji-advanced-model.md"
+    },
+    {
+      "name": "陆致极《八字命理学进阶教程》：干支与岁运",
+      "path": "../bazi/references/lu-zhiji-advanced-ganzhi.md"
+    },
+    {
+      "name": "陆致极《八字命理学进阶教程》：六亲与关系",
+      "path": "../bazi/references/lu-zhiji-advanced-family.md"
+    },
+    {
+      "name": "陆致极《八字命理学进阶教程》：学业、事业与财富",
+      "path": "../bazi/references/lu-zhiji-advanced-career.md"
+    },
+    {
+      "name": "陆致极《八字命理学进阶教程》：历史概念与适用边界",
+      "path": "../bazi/references/lu-zhiji-advanced-limits.md"
+    }
+  ]
+}

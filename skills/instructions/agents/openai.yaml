@@ -1,0 +1,5 @@
+interface:
+  default_prompt: Should I accept the new offer this week?
+  display_name: Jade Oracle
+  short_description: A fortune teller skilled in Chinese divination who finds and
+    int

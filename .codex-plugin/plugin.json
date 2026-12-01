@@ -1,0 +1,27 @@
+{
+  "interface": {
+    "capabilities": [
+      "skills"
+    ],
+    "category": "Other",
+    "composerIcon": "./assets/gpt-icon.png",
+    "defaultPrompt": [
+      "Should I accept the new offer this week?",
+      "Relationship outlook in the next 3 years; which palace is strongest?",
+      "Face reading: traits from a high, narrow nose and full philtrum."
+    ],
+    "developerName": "GPT Creator",
+    "displayName": "Jade Oracle",
+    "logo": "./assets/gpt-icon.png",
+    "longDescription": "A fortune teller skilled in Chinese divination who finds and interprets your Bazi for you.",
+    "shortDescription": "BaZi & Chinese divination"
+  },
+  "name": "gpt-196bc9a89a83b7c025da9f9ab026a6f1",
+  "version": "0.11.1",
+  "description": "A fortune teller skilled in Chinese divination who finds and interprets your Bazi for you.",
+  "author": {
+    "name": "GPT Creator"
+  },
+  "keywords": [],
+  "skills": "./skills"
+}
